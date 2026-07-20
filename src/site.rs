@@ -1,62 +1,46 @@
-//! Site helper.
+//! Site state management.
 
 use super::*;
 
-use axum::response::Redirect;
 use clap::Parser;
 use handlebars::Handlebars;
 
 /// Shareable site state wrapper.
 #[derive(Clone)]
-pub struct Site(Arc<SiteWrapped>);
+pub struct Site(Arc<SiteState>);
 
 impl Site {
     /// Generate shared site.
     pub async fn new() -> Result<Self> {
-        Ok(Site(Arc::new(SiteWrapped::new().await?)))
+        Ok(Site(Arc::new(SiteState::new().await?)))
     }
 
     /// Serve site.
     pub async fn serve(&self) -> Result<()> {
-        // Set up routing.
-        let mut app = Router::new();
-        app = app.route("/", get(pages::index::visit_index));
-        app = app.route("/styles/{*path}", get(resources::get_style));
-        app = app.route("/theme.css", get(theme::get_theme));
-        app = app.route("/fonts/{*path}", get(resources::get_font));
-        app = app.route("/media/{*path}", get(resources::get_media));
-        app = app.route("/blog", get(pages::blog::visit_blog_index));
-        app = app.route("/blog.feed", get(pages::blog::visit_blog_feed));
-        app = app.route("/blog/{:path}", get(pages::blog::visit_blog));
-        app = app.route(
-            "/blog/media/{*resource}",
-            get(pages::blog::get_blog_resource),
-        );
-        app = app.route("/blog/tag/{:tag}", get(pages::blog::visit_tag));
-        app = Site::add_redirect(app, "/feed", "/blog.feed");
-        app = Site::add_redirect(app, "/feed.xml", "/blog.feed");
-        app = Site::add_redirect(app, "/atom.xml", "/blog.feed");
-        app = app.route("/links", get(pages::links::visit_links_index));
-        app = Site::add_redirect(app, "/bookmarks", "/links");
-        app = Site::add_redirect(app, "/postroll", "/links");
-        app = Site::add_redirect(app, "/parks", "https://parks.hachha.dev");
-        app = app.route("/links/feed.xml", get(pages::links::visit_links_feed));
-        app = Site::add_redirect(app, "/links.feed", "/links/feed.xml");
-        app = Site::add_redirect(app, "/links/atom.xml", "/links/feed.xml");
-        app = app.route("/projects", get(pages::projects::visit_projects));
-        app = app.route("/favicon.ico", get(resources::get_favicon));
-        app = app.route("/robots.txt", get(resources::get_robots_txt));
-        app = app.route("/version", get(pages::meta::version));
-        app = app.fallback(get(pages::error::visit_404));
-        app = app.layer(tower_http::trace::TraceLayer::new_for_http());
+        // Set up routing:
+        let mut router = Router::new();
 
-        // Add slash pages.
-        app = self.pages().slashpages.add_routes(app);
+        // Add base routes:
+        router = router.route("/styles/{*path}", get(resources::get_style));
+        router = router.route("/theme.css", get(theme::get_theme));
+        router = router.route("/fonts/{*path}", get(resources::get_font));
+        router = router.route("/media/{*path}", get(resources::get_media));
+        router = router.route("/favicon.ico", get(resources::get_favicon));
+        router = router.route("/robots.txt", get(resources::get_robots_txt));
 
-        // Add self as state.
-        let app = app.with_state(self.clone());
+        // Add page routes:
+        router = router.merge(self.0.pages.router());
 
-        // Serve.
+        // Custom routes:
+        router = router.redirect("/parks", "https://parks.hachha.dev");
+
+        // Add logging layer:
+        router = router.layer(tower_http::trace::TraceLayer::new_for_http());
+
+        // Add self as state:
+        let app = router.with_state(self.clone());
+
+        // Serve:
         tracing::info!("Serving haccha.dev on {}", self.config().port);
         tracing::debug!("Debug @ http://127.0.0.1:{}", self.config().port);
         let addr = SocketAddr::from(([0, 0, 0, 0], self.config().port));
@@ -64,22 +48,6 @@ impl Site {
         axum::serve(listener, app.into_make_service()).await?;
 
         Ok(())
-    }
-
-    /// Add redirect.
-    fn add_redirect<T>(
-        router: Router<T>,
-        from_page: impl AsRef<str>,
-        to_page: impl AsRef<str>,
-    ) -> Router<T>
-    where
-        T: Clone + Send + Sync + 'static,
-    {
-        let to_page: String = to_page.as_ref().to_string();
-        router.route(
-            from_page.as_ref(),
-            get(|| async move { Redirect::temporary(to_page.as_ref()) }),
-        )
     }
 
     /// Get config.
@@ -156,7 +124,7 @@ impl Site {
 }
 
 /// Site state.
-struct SiteWrapped {
+struct SiteState {
     config: SiteConfig,
     db: Arc<Database>,
     templater: Arc<Handlebars<'static>>,
@@ -166,7 +134,7 @@ struct SiteWrapped {
     page_cache: Cache<RenderedHtml>,
 }
 
-impl SiteWrapped {
+impl SiteState {
     /// Generate new site object.
     async fn new() -> Result<Self> {
         // Parse arguments.
@@ -180,7 +148,7 @@ impl SiteWrapped {
         let packed_data = Arc::new(PackedData::new(args.packed_data())?);
 
         // Configure site struct.
-        Ok(SiteWrapped {
+        Ok(SiteState {
             db: Arc::new(Database::new("site.db").await?),
             templater: Arc::new(create_templater()?),
             pages: Arc::new(Pages::new(packed_data.clone())?),

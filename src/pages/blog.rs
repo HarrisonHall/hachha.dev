@@ -5,28 +5,28 @@ use super::*;
 use atom_syndication as atom;
 
 /// The blogs page and subpages.
-pub struct BlogsPages {
+pub struct BlogpostPages {
     index: String,
     post: String,
-    blogs: Blogs,
+    posts: Vec<Post>,
     feed: String,
     metadata: serde_json::Value,
 }
 
-impl BlogsPages {
+impl BlogpostPages {
     /// Generate new blogs pages.
     pub fn new(packed_data: Arc<PackedData>) -> Result<Self> {
         // Parse pages.
         let blogs_template = util::read_embedded_text::<EmbeddedPages>("blogs.html")?;
         let post_template = util::read_embedded_text::<EmbeddedPages>("post.html")?;
-        let mut blogs = Blogs::default();
+        let mut posts = Vec::<Post>::new();
         for (path, _data) in packed_data.iter() {
             if !(path.starts_with("content/posts") && path.ends_with(".md")) {
                 continue;
             }
 
             let full_text = packed_data.read_text(path)?;
-            match markdown_frontmatter::parse::<Blog>(&full_text) {
+            match markdown_frontmatter::parse::<Post>(&full_text) {
                 Ok((mut blog, markdown)) => {
                     match std::path::Path::new(&path).parent() {
                         Some(parent) => {
@@ -55,7 +55,7 @@ impl BlogsPages {
                         continue;
                     }
 
-                    blogs.push(blog);
+                    posts.push(blog);
                 }
                 Err(e) => {
                     tracing::error!("Failed to parse blog ({path}): {e}");
@@ -63,8 +63,8 @@ impl BlogsPages {
             };
         }
 
-        blogs.sort();
-        blogs.reverse();
+        posts.sort();
+        posts.reverse();
 
         // Parse into atom feed.
         let mut feed_builder = atom::FeedBuilder::default();
@@ -80,7 +80,7 @@ impl BlogsPages {
             .icon("https://hachha.dev/media/catman.png".to_string())
             .subtitle(Some("hachha.dev blog feed".to_string().into()));
         let mut entries = Vec::new();
-        for blog in blogs.iter() {
+        for blog in posts.iter() {
             let timestamp: chrono::DateTime<chrono::FixedOffset> = blog
                 .date
                 .and_time(chrono::NaiveTime::default())
@@ -115,7 +115,7 @@ impl BlogsPages {
         let mut metadata = json!({});
         let mut blog_metadata: Vec<serde_json::Value> = Vec::new();
         let mut all_tags: BTreeSet<String> = BTreeSet::new();
-        for (i, blog) in blogs.iter().enumerate() {
+        for (i, blog) in posts.iter().enumerate() {
             let mut meta = blog.metadata.clone();
             util::merge_json(&mut meta, &json!({"darken": i % 2 == 0, "path": blog.uri}))?;
             blog_metadata.push(meta);
@@ -134,56 +134,40 @@ impl BlogsPages {
         );
         metadata["tag"] = serde_json::Value::String("".into());
 
-        Ok(BlogsPages {
+        Ok(BlogpostPages {
             index: blogs_template,
             post: post_template,
-            blogs,
+            posts,
             feed,
             metadata,
         })
     }
 
-    fn get_blog(&self, path: &str) -> Option<&Blog> {
-        self.blogs
+    fn get_blog(&self, path: &str) -> Option<&Post> {
+        self.posts
             .iter()
             .find(|&other_blog| path == other_blog.uri)
             .map(|v| v as _)
     }
-}
 
-/// Parsed blog list.
-#[derive(Clone, Debug, Serialize, Deserialize, Default)]
-struct Blogs {
-    /// Blog posts.
-    posts: Vec<Blog>,
-}
-
-impl std::ops::Deref for Blogs {
-    type Target = Vec<Blog>;
-    fn deref(&self) -> &Self::Target {
+    pub fn posts(&self) -> &Vec<Post> {
         &self.posts
     }
 }
 
-impl std::ops::DerefMut for Blogs {
-    fn deref_mut(&mut self) -> &mut Self::Target {
-        &mut self.posts
-    }
-}
-
-/// Parsed blog data.
+/// Parsed post data.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(default)]
-pub struct Blog {
+pub struct Post {
     /// Title of the blog.
-    name: String,
+    pub name: String,
     /// Description of blog.
-    blurb: String,
+    pub blurb: String,
     /// Date blog was written.
-    date: chrono::NaiveDate,
+    pub date: chrono::NaiveDate,
     /// Relative URI for blog.
     #[serde(alias = "article", alias = "post")]
-    uri: String,
+    pub uri: String,
     /// Resource path directory name (e.g., 2026-02-01-cool_blog).
     #[serde(default)]
     directory: String,
@@ -197,19 +181,19 @@ pub struct Blog {
     #[serde(skip)]
     metadata: serde_json::Value,
     /// Unpublished flag.
-    #[serde(default = "Blog::default_unpublished")]
-    unpublished: bool,
+    #[serde(default = "Post::default_unpublished")]
+    pub unpublished: bool,
 }
 
-impl Blog {
+impl Post {
     fn default_unpublished() -> bool {
         false
     }
 }
 
-impl Default for Blog {
+impl Default for Post {
     fn default() -> Self {
-        Blog {
+        Post {
             name: "".to_string(),
             blurb: "".to_string(),
             date: chrono::NaiveDate::default(),
@@ -223,13 +207,13 @@ impl Default for Blog {
     }
 }
 
-impl std::cmp::PartialOrd for Blog {
+impl std::cmp::PartialOrd for Post {
     fn partial_cmp(&self, other: &Self) -> Option<std::cmp::Ordering> {
         Some(self.cmp(other))
     }
 }
 
-impl std::cmp::Ord for Blog {
+impl std::cmp::Ord for Post {
     fn cmp(&self, other: &Self) -> std::cmp::Ordering {
         self.date.cmp(&other.date)
     }
@@ -307,7 +291,7 @@ pub async fn visit_tag_internal(tag: Option<&str>, State(site): State<Site>) -> 
     // Collect metadata.
     let mut metadata = site.pages().blogs.metadata.clone();
     let mut blog_metadata: Vec<serde_json::Value> = Vec::new();
-    for blog in site.pages().blogs.blogs.iter() {
+    for blog in site.pages().blogs.posts.iter() {
         for other_tag in &blog.tags {
             if Some(other_tag.as_str()) == tag {
                 let mut meta = blog.metadata.clone();

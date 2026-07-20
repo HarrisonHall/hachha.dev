@@ -1309,7 +1309,7 @@ dependencies = [
 
 [[package]]
 name = "hachha-dev"
-version = "0.19.0"
+version = "0.20.0"
 dependencies = [
  "atom_syndication",
  "axum",
@@ -1327,6 +1327,7 @@ dependencies = [
  "semver",
  "serde",
  "serde_json",
+ "sitemap-rs",
  "tar",
  "tokio",
  "toml 0.8.19",
@@ -3009,6 +3010,16 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b2aa850e253778c88a04c3d7323b043aeda9d3e30d5971937c1855769763678e"
 
 [[package]]
+name = "sitemap-rs"
+version = "0.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e79ce04e83d8fd0b20507cdee343806f3434d2450592cb7d5ad351a53b5b74f7"
+dependencies = [
+ "chrono",
+ "xml-builder",
+]
+
+[[package]]
 name = "sketches-ddsketch"
 version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4398,6 +4409,12 @@ name = "xdg"
 version = "3.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2fb433233f2df9344722454bc7e96465c9d03bff9d77c248f9e7523fe79585b5"
+
+[[package]]
+name = "xml-builder"
+version = "0.5.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1c023e38161c176b6ed516e2c398acd755cd19983661eff519b811c01646e10f"
 
 [[package]]
 name = "yaml-rust"

@@ -297,3 +297,18 @@ pub fn adjust_content_header(
     };
     ([(axum::http::header::CONTENT_TYPE, content_type)], response)
 }
+
+pub trait RouterExt {
+    /// Add redirect to another page.
+    fn redirect(self, from_page: impl AsRef<str>, to_page: impl AsRef<str>) -> Self;
+}
+
+impl<T: Clone + Send + Sync + 'static> RouterExt for Router<T> {
+    fn redirect(self, from_page: impl AsRef<str>, to_page: impl AsRef<str>) -> Self {
+        let to_page: String = to_page.as_ref().to_string();
+        self.route(
+            from_page.as_ref(),
+            get(|| async move { axum::response::Redirect::temporary(to_page.as_ref()) }),
+        )
+    }
+}

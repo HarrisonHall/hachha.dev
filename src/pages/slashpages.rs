@@ -47,11 +47,17 @@ impl SlashPages {
         Ok(sp)
     }
 
-    /// Add slashpages.
-    pub fn add_routes(&self, mut router: Router<Site>) -> Router<Site> {
+    /// Add slashpages to router.
+    pub(super) fn add_routes(
+        &self,
+        mut router: Router<Site>,
+        sitemap: &mut SiteMapBuilder,
+        build_time: chrono::DateTime<chrono::FixedOffset>,
+    ) -> Router<Site> {
         for slashpage in self.pages.keys() {
             tracing::debug!("Adding slashpage /{}", slashpage);
             router = router.route(&format!("/{slashpage}"), get(visit_slashpage));
+            sitemap.add_page(format!("/{slashpage}"), build_time.clone());
         }
 
         router
