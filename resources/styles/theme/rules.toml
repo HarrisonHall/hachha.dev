@@ -29,6 +29,11 @@ dates = ["03/15"]
 theme = "naked_day.css"
 dates = ["04/09"]
 
+# Excuse to use oxocarbon: IBM founding.
+[[rules]]
+theme = "oxocarbon.css"
+dates = ["06/16"]
+
 # Cat day (us).
 [[rules]]
 theme = "catppuccin_mocha.css"
