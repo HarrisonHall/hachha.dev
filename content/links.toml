@@ -324,6 +324,24 @@ description = "Use 'tk' (to come) as a placeholder"
 url = "https://atthis.link/blog/2024/49629.html"
 date = "2026-07-13"
 
+[[links]]
+title = "You don’t have to blog like me"
+description = "> You just have to blog."
+url = "https://danq.me/2026/07/02/you-dont-have-to-blog-like-me/"
+date = "2026-07-26"
+
+[[links]]
+title = "Two Ways to Design"
+description = "> There are two ways of constructing a software design. One way is to make it so simple that there are obviously no deficiencies. And the other way is to make it so complicated that there are no obvious deficiencies."
+url = "https://wiki.c2.com/?TwoWaysToDesign"
+date = "2026-07-30"
+
+[[links]]
+title = "Constructive (XKCD)"
+description = "---"
+url = "https://xkcd.com/810/"
+date = "2026-07-30"
+
 # [[links]]
 # title = ""
 # description = ""
