@@ -46,6 +46,7 @@
 	--pico-underline: var(--primary);
 	--pico-mark-color: var(--card);
 	--pico-mark-background-color: var(--secondary);
+	--pico-code-background-color: var(--card);
 
 	--pico-typography-spacing-top: 0.2rem !important;
 	--pico-typography-spacing-vertical: 1rem !important;
