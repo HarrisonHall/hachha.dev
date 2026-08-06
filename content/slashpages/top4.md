@@ -8,10 +8,11 @@
 - Project M (SSBM/SSBB)
 - A Hat in Time
 - Shovel Knight
-- Undertale
+- Undertale/Deltarune
 - Super Mario World
 - Omori
 - Chicory
+- Animal Well
 
 - Mario and Luigi: Bowser's Inside Story
 - A Link Between Worlds
@@ -21,7 +22,7 @@
 - Marvel's Spider-Man
 - Golf with your Friends
 - Witch It!
-- God of war
+- God of War
 - Breath of the Wild
 - Adventure
 - Super Mario 64
@@ -56,7 +57,7 @@
 
 - Ano Hana
 - Mushoku Tensei
-- Oshi No Ko
+- Oshi no Ko
 -
 
 ## Books

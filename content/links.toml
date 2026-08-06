@@ -342,6 +342,24 @@ description = "---"
 url = "https://xkcd.com/810/"
 date = "2026-07-30"
 
+[[links]]
+title = "Offensive Internet Posture"
+description = "Tactics against the \"internet bottom feeders.\""
+url = "https://bruceediger.com/posts/offensive-machine/"
+date = "2026-08-05"
+
+# [[links]]
+# title = "I Am An AI Hater"
+# description = ""
+# url = "https://anthonymoser.github.io/writing/ai/haterdom/2025/08/26/i-am-an-ai-hater.html"
+# date = "2026-08-05"
+
+[[links]]
+title = "if experience is the goal, then you always win"
+description = "the moat of low status"
+url = "https://www.startingfromnix.com/p/if-experience-is-the-goal-then-you"
+date = "2026-08-16"
+
 # [[links]]
 # title = ""
 # description = ""
