@@ -356,9 +356,27 @@ date = "2026-08-05"
 
 [[links]]
 title = "if experience is the goal, then you always win"
-description = "the moat of low status"
+description = "About the \"moat of low status\""
 url = "https://www.startingfromnix.com/p/if-experience-is-the-goal-then-you"
 date = "2026-08-16"
+
+[[links]]
+title = "It Breaks a Village: Bevy's 6th Birthday"
+description = "> Nothing to Showcase"
+url = "https://blog.fallible.net/it-breaks-a-village/"
+date = "2026-09-10"
+
+# [[links]]
+# title = "There's no such thing as Just a Tool"
+# description = ""
+# url = "https://deadsimpletech.com/blog/no-such-thing-as-just-a-tool"
+# date = "2026-09-10"
+
+# [[links]]
+# title = "Stop saying that AI is just a tool and it only matters how it is used"
+# description = ""
+# url = "https://www.frank.computer/blog/2025/05/just-a-tool.html"
+# date = "2026-09-10"
 
 # [[links]]
 # title = ""

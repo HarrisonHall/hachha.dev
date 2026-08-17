@@ -1,0 +1,7 @@
+*.otf -linguist-detectable
+*.ttf -linguist-detectable
+
+resources/styles/highlight.js/* -linguist-detectable
+resources/styles/phospor/* -linguist-detectable
+resources/styles/pico.css/* -linguist-detectable
+resources/media/* -linguist-detectable
