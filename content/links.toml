@@ -378,6 +378,282 @@ date = "2026-09-10"
 # url = "https://www.frank.computer/blog/2025/05/just-a-tool.html"
 # date = "2026-09-10"
 
+[[links]]
+title = "Just Can’t Sit Still"
+description = "> Either way, I think it’s settled."
+url = "https://householderkarl.com/just-cant-sit-still/"
+date = "2026-11-19"
+
+[[links]]
+title = "Boring Work Needs Tension"
+description = "Everything can be improved"
+url = "https://iaziz786.com/blog/boring-work-needs-tension/"
+date = "2026-11-19"
+
+[[links]]
+title = "Stop Avoiding Politics"
+description = "> The best technical leaders are incredibly political."
+url = "https://terriblesoftware.org/2025/10/01/stop-avoiding-politics/"
+date = "2026-11-19"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = " https://www.indiehackers.com/post/lifestyle/increasing-your-practice-surface-area-agxYGi9bL0gd1WYYQZAu"
+# date = ""
+
+[[links]]
+title = "What Happened To Running What You Wanted On Your Own Machine?"
+description = "> It’s your computer, it should run what you want it to!"
+url = "https://hackaday.com/2025/10/22/what-happened-to-running-what-you-wanted-on-your-own-machine/"
+date = "2026-11-19"
+
+[[links]]
+title = "Needy programs"
+description = "> `ls` never asks you to create an account or to update."
+url = "https://tonsky.me/blog/needy-programs/"
+date = "2026-11-19"
+
+[[links]]
+title = "Readonly Characters Are a Big Deal"
+description = "A useful editor feature"
+url = "https://matklad.github.io/2025/11/10/readonly-characters.html"
+date = "2026-11-19"
+
+# [[links]]
+# title = "build system tradeoffs"
+# description = ""
+# url = "https://jyn.dev/build-system-tradeoffs"
+# date = "2026-11-19"
+
+[[links]]
+title = "How the creator economy destroyed the internet"
+description = "This is the media ecosystem we live in now — a supercharged shopping system that thrives on outrage, dominates the culture, and resists any real scrutiny because no one’s really in charge, and another generation of creators is always there to exploit."
+url = "https://www.theverge.com/cs/features/810002/influencers-creator-economy-special-series"
+date = "2026-11-19"
+
+[[links]]
+title = "The Internet forgets, but I don’t want to"
+description = "Building your own 'social media' scrapbook"
+url = "https://alexwlchan.net/2025/social-media-scrapbook/"
+date = "2026-11-19"
+
+[[links]]
+title = "Your Smartphone, Their Rules"
+description = "> How App Stores Enable Corporate-Government Censorship"
+url = "https://www.aclu.org/news/free-speech/app-store-oligopoly"
+date = "2026-11-19"
+
+[[links]]
+title = "Making an LSP for great good"
+description = "Rust LSP tutorial"
+url = "https://thunderseethe.dev/posts/lsp-base/"
+date = "2026-11-19"
+
+[[links]]
+title = "The rise (and future fall) of Discord"
+description = "Open systems = future"
+url = "https://slugcat.systems/post/24-12-12-the-rise-and-future-fall-of-discord/"
+date = "2026-11-19"
+
+[[links]]
+title = "Software craftsmanship is dead"
+description = "> Or maybe, and this is something I really fear, maybe the people who truly focus on the craft of software engineering are retiring or getting run off."
+url = "https://www.pcloadletter.dev/blog/craftsmanship-is-dead/"
+date = "2026-11-19"
+
+[[links]]
+title = "Permacomputing Principles"
+description = "> Hope for the Best, Prepare for the Worst"
+url = "https://permacomputing.net/principles/"
+date = "2026-11-19"
+
+[[links]]
+title = "RSS Feeds Send Me More Traffic Than Google"
+description = "Counterintuitively, RSS traffic may be more significant than anticipated"
+url = "https://shkspr.mobi/blog/2026/05/rss-feeds-send-me-more-traffic-than-google/"
+date = "2026-11-19"
+
+[[links]]
+title = "The Old Internet is Still Here"
+description = "Don't lament the 'old' internet, we can still surf the web."
+url = "https://tylergaw.com/blog/the-old-internet-is-still-here/"
+date = "2026-11-19"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://www.scottsmitelli.com/articles/you-dont-have-to/"
+# date = ""
+
+[[links]]
+title = "Sprites on the Web"
+description = "Animation tutorial"
+url = "https://www.joshwcomeau.com/animation/sprites/"
+date = "2026-11-19"
+
+[[links]]
+title = "Use Protocols, Not Services"
+description = "> it is time for us to start using protocols again instead of services"
+url = "https://notnotp.com/notes/use-protocols-not-services/"
+date = "2026-11-19"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://mnot.net/blog/2026/open_web"
+# date = "2026-11-20"
+
+[[links]]
+title = "How to Choose Colors for Your CLI Applications"
+description = "Not all colors are accessible"
+url = "https://blog.xoria.org/terminal-colors/"
+date = "2026-11-20"
+
+[[links]]
+title = "The IndieWeb and Small web"
+description = "Comparing both communities"
+url = "https://christiano.dev/post/indieweb_smallweb/"
+date = "2026-11-20"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://sneakerweb.org/"
+# date = "2026-11-20"
+
+[[links]]
+title = "Semantic Line Breaks"
+description = "Some of the strategies to using GNU `troff` apply to general text formatting"
+url = "https://bruceediger.com/posts/semantic-line-breaks/"
+date = "2026-11-20"
+
+[[links]]
+title = "The Cold Email"
+description = "> In this case, you tend not to remember the awkward chat you had with the famous CEO at the meetup, or that one email you fired off three years ago, but you remember the outcome of the things that did go well."
+url = "https://zachholman.com/posts/cold-email"
+date = "2026-11-20"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://thenoisyroom.com/"
+# date = "2026-11-20"
+
+[[links]]
+title = "Joyful web design"
+description = "> I want this site to be a constellation of moments of joy."
+url = "https://jamesg.blog/2026/05/01/joyful-web-design"
+date = "2026-11-20"
+
+# [[links]]
+# title = "Building an AsyncIO executor for the 3DS (pt 1!)"
+# description = ""
+# url = "https://blog.cat-girl.gay/3ds-async-part-one/"
+# date = "2026-11-20"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://mrmarket.bearblog.dev/what-the-fuck-happened-to-nerds/"
+# date = "2026-11-20"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://blog.jim-nielsen.com/2026/talk-notes-modernization-treadmill/"
+# date = "2026-11-20"
+
+[[links]]
+title = "What Happened to the Desktop Metaphor?"
+description = "> The Desktop Is Not Dead"
+url = "https://deadparrotbbs.com/what-happened-to-the-desktop-metaphor/"
+date = "2026-11-20"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://pxlnv.com/linklog/marcotte-recommendation-engines/"
+# date = "2026-11-20"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://www.autodidacts.io/feeling-the-caffeine-wake-up-your-body/"
+# date = "2026-11-20"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://bower.sh/smol-contract"
+# date = "2026-11-20"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://pgadey.ca/notes/notebook-as-happy-place/"
+# date = "2026-11-20"
+
+# [[links]]
+# title = "We Need Smart People Who Give a Shit"
+# description = "> Unfortunately, we're all getting burned."
+# url = "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/"
+# date = "2026-11-20"
+
+# [[links]]
+# title = "Yes, I want to pay for that"
+# description = "> Because I give a shit about people."
+# url = "https://gomakethings.com/articles/yes-i-want-to-pay-for-that/"
+# date = "2026-11-20"
+
+[[links]]
+title = "Grit your teeth and ship it"
+description = "Be prolific"
+url = "https://www.seangoedecke.com/grit-your-teeth-and-ship-it/"
+date = "2026-11-20"
+
+[[links]]
+title = "Sort By Rarity"
+description = "Post rarity should impact discoverability"
+url = "https://notes.zachmanson.com/sort-by-rarity/"
+date = "2026-11-20"
+
+# [[links]]
+# title = ""
+# description = ""
+# url = "https://www.techemails.com/p/bill-gates-tries-to-install-movie-maker"
+# date = "2026-11-20"
+
+# # [[links]]
+# # title = ""
+# # description = ""
+# # url = "https://www.netmeister.org/blog/everybodys-lost-their-minds.html"
+# # date = ""
+
+# [[links]]
+# title = "Excellence is a Habit"
+# description = ""
+# url = "https://ronjeffries.com/articles/-v026/p/m/"
+# date = "2026-11-20"
+
+[[links]]
+title = "Dead dreams of smart devices"
+description = "I **also** *used* to wear a fitbit."
+url = "https://puppynet.work/dead-dreams-of-smart-devices/"
+date = "2026-11-20"
+
+# # [[links]]
+# # title = ""
+# # description = ""
+# # url = "https://clankerfree.org/"
+# # date = ""
+
+[[links]]
+title = "i am a better person without my phone"
+description = "> I got things done. I felt less stressed and irritated. The less I used the phone, the less incessant my desire to pick it up."
+url = "https://jeffdelp.bearblog.dev/without-my-phone/"
+date = "2026-11-20"
+
 # [[links]]
 # title = ""
 # description = ""
