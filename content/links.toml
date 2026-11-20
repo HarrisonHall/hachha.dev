@@ -570,29 +570,35 @@ description = "> The Desktop Is Not Dead"
 url = "https://deadparrotbbs.com/what-happened-to-the-desktop-metaphor/"
 date = "2026-11-20"
 
-# [[links]]
-# title = ""
-# description = ""
-# url = "https://pxlnv.com/linklog/marcotte-recommendation-engines/"
-# date = "2026-11-20"
+[[links]]
+title = "All watched over by algorithms of loving grace."
+description = "> Tired in my bones."
+url = "https://ethanmarcotte.com/wrote/all-watched-over-by-algorithms-of-loving-grace/"
+date = "2026-11-20"
 
-# [[links]]
-# title = ""
-# description = ""
-# url = "https://www.autodidacts.io/feeling-the-caffeine-wake-up-your-body/"
-# date = "2026-11-20"
+[[links]]
+title = "Tired of Recommendation Engines"
+description = "> Even calling them \"suggestions\" or \"recommendations\" feels a little bit generous"
+url = "https://pxlnv.com/linklog/marcotte-recommendation-engines/"
+date = "2026-11-20"
 
-# [[links]]
-# title = ""
-# description = ""
-# url = "https://bower.sh/smol-contract"
-# date = "2026-11-20"
+[[links]]
+title = "Feeling The Caffeine Wake Up Your Body"
+description = "> I drink caffeine. Like, a lot of caffeine."
+url = "https://www.autodidacts.io/feeling-the-caffeine-wake-up-your-body/"
+date = "2026-11-20"
 
-# [[links]]
-# title = ""
-# description = ""
-# url = "https://pgadey.ca/notes/notebook-as-happy-place/"
-# date = "2026-11-20"
+[[links]]
+title = "smol contract"
+description = "Limitation breeds creativity"
+url = "https://bower.sh/smol-contract"
+date = "2026-11-20"
+
+[[links]]
+title = "Notebook as Happy Place"
+description = "> Does anyone else get such a thrill out of revisiting old notebooks?"
+url = "https://pgadey.ca/notes/notebook-as-happy-place/"
+date = "2026-11-20"
 
 # [[links]]
 # title = "We Need Smart People Who Give a Shit"
@@ -619,16 +625,16 @@ url = "https://notes.zachmanson.com/sort-by-rarity/"
 date = "2026-11-20"
 
 # [[links]]
-# title = ""
-# description = ""
+# title = "Bill Gates tries to install Movie Maker"
+# description = "Microsoft is shit"
 # url = "https://www.techemails.com/p/bill-gates-tries-to-install-movie-maker"
 # date = "2026-11-20"
 
-# # [[links]]
-# # title = ""
-# # description = ""
-# # url = "https://www.netmeister.org/blog/everybodys-lost-their-minds.html"
-# # date = ""
+# [[links]]
+# title = "Everybody's Lost Their Minds"
+# description = ""
+# url = "https://www.netmeister.org/blog/everybodys-lost-their-minds.html"
+# date = "2026-11-20"
 
 # [[links]]
 # title = "Excellence is a Habit"
