@@ -101,6 +101,7 @@ title = "The Act of Creation"
 description = "Everyone should create."
 url = "https://sheep.horse/2025/1/the_act_of_creation.html"
 date = "2025-02-26"
+tags = ["star", "star", "star"]
 
 [[links]]
 title = "how AWS S3 serves 1 petabyte per second on top of slow HDDs"
@@ -149,6 +150,7 @@ title = "You should feed the bots"
 description = "Offense is the best defense."
 url = "https://maurycyz.com/misc/the_cost_of_trash/"
 date = "2025-12-06"
+tags = ["funny"]
 
 [[links]]
 title = "Feed me up, Scotty!"
@@ -209,6 +211,7 @@ title = "Grug design"
 description = "'nuff said"
 url = "https://www.grug.design/know"
 date = "2026-04-26"
+tags = ["funny"]
 
 [[links]]
 title = "No adblocker detected"
@@ -299,6 +302,7 @@ title = "But yak shaving is fun"
 description = "Include your dependencies-- or write them yourself"
 url = "https://parksb.github.io/en/article/32.html"
 date = "2026-06-22"
+tags = ["funny"]
 
 [[links]]
 title = "The Case for Physical Media Ownership"
@@ -323,6 +327,7 @@ title = "TK, or the secret to effortless writing"
 description = "Use 'tk' (to come) as a placeholder"
 url = "https://atthis.link/blog/2024/49629.html"
 date = "2026-07-13"
+tags = ["star"]
 
 [[links]]
 title = "You don’t have to blog like me"
@@ -359,6 +364,7 @@ title = "if experience is the goal, then you always win"
 description = "About the \"moat of low status\""
 url = "https://www.startingfromnix.com/p/if-experience-is-the-goal-then-you"
 date = "2026-08-16"
+tags = ["star"]
 
 [[links]]
 title = "It Breaks a Village: Bevy's 6th Birthday"
@@ -395,6 +401,7 @@ title = "Stop Avoiding Politics"
 description = "> The best technical leaders are incredibly political."
 url = "https://terriblesoftware.org/2025/10/01/stop-avoiding-politics/"
 date = "2026-11-19"
+tags = ["star"]
 
 # [[links]]
 # title = ""
@@ -437,6 +444,7 @@ title = "The Internet forgets, but I don’t want to"
 description = "Building your own 'social media' scrapbook"
 url = "https://alexwlchan.net/2025/social-media-scrapbook/"
 date = "2026-11-19"
+tags = ["star", "star"]
 
 [[links]]
 title = "Your Smartphone, Their Rules"
@@ -462,17 +470,18 @@ description = "> Or maybe, and this is something I really fear, maybe the people
 url = "https://www.pcloadletter.dev/blog/craftsmanship-is-dead/"
 date = "2026-11-19"
 
-[[links]]
-title = "Permacomputing Principles"
-description = "> Hope for the Best, Prepare for the Worst"
-url = "https://permacomputing.net/principles/"
-date = "2026-11-19"
+# [[links]]
+# title = "Permacomputing Principles"
+# description = "> Hope for the Best, Prepare for the Worst"
+# url = "https://permacomputing.net/principles/"
+# date = "2026-11-19"
 
 [[links]]
 title = "RSS Feeds Send Me More Traffic Than Google"
 description = "Counterintuitively, RSS traffic may be more significant than anticipated"
 url = "https://shkspr.mobi/blog/2026/05/rss-feeds-send-me-more-traffic-than-google/"
 date = "2026-11-19"
+tags = ["star"]
 
 [[links]]
 title = "The Old Internet is Still Here"
@@ -497,6 +506,7 @@ title = "Use Protocols, Not Services"
 description = "> it is time for us to start using protocols again instead of services"
 url = "https://notnotp.com/notes/use-protocols-not-services/"
 date = "2026-11-19"
+tags = ["like"]
 
 # [[links]]
 # title = ""
@@ -533,6 +543,7 @@ title = "The Cold Email"
 description = "> In this case, you tend not to remember the awkward chat you had with the famous CEO at the meetup, or that one email you fired off three years ago, but you remember the outcome of the things that did go well."
 url = "https://zachholman.com/posts/cold-email"
 date = "2026-11-20"
+tags = ["star"]
 
 # [[links]]
 # title = ""
@@ -599,6 +610,7 @@ title = "Notebook as Happy Place"
 description = "> Does anyone else get such a thrill out of revisiting old notebooks?"
 url = "https://pgadey.ca/notes/notebook-as-happy-place/"
 date = "2026-11-20"
+tags = ["star"]
 
 # [[links]]
 # title = "We Need Smart People Who Give a Shit"
@@ -659,6 +671,13 @@ title = "i am a better person without my phone"
 description = "> I got things done. I felt less stressed and irritated. The less I used the phone, the less incessant my desire to pick it up."
 url = "https://jeffdelp.bearblog.dev/without-my-phone/"
 date = "2026-11-20"
+
+[[links]]
+title = "The Fear of Dying Before You Become Yourself"
+description = ""
+url = "https://www.dailicle.com/read/the-fear-of-dying-before-you-become-yourself"
+date = "2026-11-22"
+tags = ["star", "star", "star"]
 
 # [[links]]
 # title = ""

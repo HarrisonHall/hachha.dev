@@ -112,6 +112,9 @@ pub struct Link {
     url: String,
     /// Date link was added.
     date: chrono::NaiveDate,
+    /// Tags for the link.
+    #[serde(default)]
+    tags: Vec<String>,
 }
 
 impl Default for Link {
@@ -121,6 +124,7 @@ impl Default for Link {
             description: "".into(),
             url: "".into(),
             date: chrono::NaiveDate::default(),
+            tags: Vec::new(),
         }
     }
 }

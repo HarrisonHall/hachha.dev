@@ -384,6 +384,10 @@ hr {
 	text-align: left;
 }
 
+.text-right {
+	text-align: right;
+}
+
 .box {
 	background-color: var(--card);
 }

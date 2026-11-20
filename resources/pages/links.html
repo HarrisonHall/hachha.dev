@@ -59,6 +59,21 @@
               </div>
               <div class="flex-initial padded-md">
                 {{> templates/generic/date_badge.html date=date }}
+                {{#if tags}}
+                  <div class="padded-sm text-center">
+                  {{#each tags}}
+                    {{#if (matches this "star")}}
+                      <i class="ph-fill ph-star" style="font-size: 1rem"></i>
+                    {{/if}}
+                    {{#if (matches this "like")}}
+                      <i class="ph-fill ph-thumbs-up" style="font-size: 1rem"></i>
+                    {{/if}}
+                    {{#if (matches this "funny")}}
+                      <i class="ph-fill ph-mask-happy" style="font-size: 1rem"></i>
+                    {{/if}}
+                  {{/each}}
+                  </div>
+                {{/if}}
               </div>
             </div>
           </a>

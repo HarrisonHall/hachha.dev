@@ -47,7 +47,7 @@ Implementation is simulation-only, in Rust.
 
 ### Toki Valley (2024-)
 
-Implementations varied.
+Implementations varied with Godot, Bevy (Rust), and raylib (Zig).
 
 ### Killer Taxi (2022-2023)
 
