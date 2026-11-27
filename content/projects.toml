@@ -50,3 +50,10 @@ description = "Japanese epub annotator & more."
 [projects.links]
 radicle = "https://radicle.network/nodes/git.hocko.tech/rad:z3hP29M8wZvaoF9CxfFzwYrkmbhDS"
 github = "https://github.com/HarrisonHall/jdpub"
+
+[[projects]]
+name = "parks"
+date = "2026-04-25"
+description = "Park and excursion tracking and blogging SSG."
+[projects.links]
+website = "https://parks.hachha.dev"

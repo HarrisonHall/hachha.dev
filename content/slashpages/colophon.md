@@ -12,7 +12,8 @@ Some of the cooler, custom features are:
 - A caching system
 - Embedded & bundled data
 - Atom feed generation
-- Blog parsing & tagging
+- Blogroll with atom feed
+- Personal blog parsing & tagging
 - [Indieweb](https://indieweb.org/) spec integrations
   - [h-card](https://indieweb.org/h-card)
   - [h-entry](https://indieweb.org/h-entry)

@@ -674,10 +674,16 @@ date = "2026-11-20"
 
 [[links]]
 title = "The Fear of Dying Before You Become Yourself"
-description = ""
+description = "---"
 url = "https://www.dailicle.com/read/the-fear-of-dying-before-you-become-yourself"
 date = "2026-11-22"
 tags = ["star", "star", "star"]
+
+[[links]]
+title = "I'm not excited about tech anymore"
+description = "There are still things to be excited about, but most new innovation lacks usefulness"
+url = "https://www.coryd.dev/posts/2026/im-not-excited-about-tech-anymore"
+date = "2026-11-30"
 
 # [[links]]
 # title = ""
