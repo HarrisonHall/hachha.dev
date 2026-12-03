@@ -16,7 +16,7 @@ projects, but _gitown_ is being actively developed as of December 2026.
 
 Currently working on an arcade/puzzle city-sim tower-defense, inspired by PvZ
 and Blue Prince. This is still being actively developed and is not yet in a
-playable state.
+"playable" state.
 
 The "simulation" of the game is fully distinct from the Macroquad frontend.
 Should the gameplay actually be fun, I may consider using gdext-rs to create a
@@ -106,6 +106,12 @@ before. This screenshot represents some advancement since that post.
 
 Implementations varied with Godot, Bevy (Rust), and Raylib (Zig).
 
+The current implementation uses Zig 0.14 with Raylib and Jolt physics. The
+engine saves the looping voxel world to a binary file and uses Flecs for
+managing the ECS. Everything works fairly well, but I have lost inspiration.
+
+I dream of the day I can use an immediate-mode physics API.
+
 ### Killer Taxi (2022–2023)
 
 This game has gone through several phases of development and is one of the more
@@ -130,7 +136,7 @@ projects--</a>
 Several legacy projects from 2018–2019 are documented as
 [a YouTube video](https://www.youtube.com/watch?v=rnHD-cO5L8k).
 
-### BigSword
+### BigSword (2021)
 
 After playing Hyrule Warriors, I was wondering how fun a game like BOTW would be
 with warriors-like mechanics. I made a simple demo world with hoards of enemies
@@ -139,27 +145,49 @@ implement.
 
 ![bigsword](/media/games/bigsword.png)
 
-Implemented with Godot.
-
-### 2Bit Physics
+![bigsword 2](/media/games/bigsword2.png)
 
 Implemented with Godot.
 
-### Crazy Train
+### 2Bit Physics (2021)
 
-![crazy train](/media/games/crazy_train.gif)
+Nintendo showed off their
+[2D BOTW prototype](https://www.ign.com/articles/2017/03/01/gdc-2017-breath-of-the-wild-team-built-2d-zelda-prototype-to-test-gameplay-abandoned-zelda-concepts-revealed)
+in 2017. Inspired by that, I made a 2D puzzle game.
+
+As GDScript is fairly loosey goosey, the development approach was to give each
+puzzle element a property, and define property interactions as they came. No
+need to overengineer any object-oriented systems. The approach worked fairly
+well and I'm confident it would scale.
+
+Several of the mechanics were carried over from BOTW. Others, like the ladder,
+were inspired by the Atari 2600 _Adventure_ game.
+
+![2bit phys title](/media/games/2bit_phys_spawn.png)
+
+![2bit phys puzzle 1](/media/games/2bit_phys_p1.png)
+
+![2bit phys puzzle 2](/media/games/2bit_phys_p2.png)
 
 Implemented with Godot.
 
 ### Magnus (2021)
 
-A magnet-inspired first-person 3D platformer.
+A first-person 3D platformer with magnet mechanics.
 
 ![magnus](/media/games/magnus_2021.png)
 
 Implemented with Godot.
 
-### Gerry's Mod
+### Crazy Train (2020)
+
+We wanted to work on our own version of Helltaker.
+
+![crazy train](/media/games/crazy_train.gif)
+
+Implemented with Godot.
+
+### Gerry's Mod (2020)
 
 Inspired by "Garry's Mod," Gerry's Mod is a game by my friend George and myself
 (Harry). Essentially a sandbox shooter with online multiplayer. We had a lot of
@@ -170,6 +198,12 @@ fun making this in college.
 ![gerry's mod monkey labs](/media/games/gerry_monkey_labs.png)
 
 ![gerry's mod class](/media/games/gerry_class.png)
+
+Implemented with Godot.
+
+### Thundercloud (again) (2020)
+
+![thundercloud battle](/media/games/thundercloud_battle.png)
 
 Implemented with Godot.
 
@@ -208,13 +242,37 @@ Implemented with Godot.
 
 ### Platty (2019)
 
+This game came out of a hackathon. We created an early prototype and wrote a
+playback system for speedrunning the game.
+
+![platty 1](/media/games/platty1.png)
+
+![platty 2](/media/games/platty2.png)
+
+![platty 3](/media/games/platty3.png)
+
 Implemented with GameMaker Studio.
 
-### TriGame
+### TriGame (2019)
+
+A game where you control a triangular prism and the varying light colors
+interact with the environment in different ways.
+
+![trigame 1](/media/games/trigame1.png)
+
+![trigame 1](/media/games/trigame2.png)
 
 Implemented with GameMaker Studio.
 
-### Tropical Tilt (2018)
+### Tropical Tilt (Tilted vapor) (2018)
+
+My first mobile game! This was on the Play Store for several years, but I never
+updated it and Google took it down. This was a simple bullet hell that utilized
+device gyroscope and color.
+
+![Tropical Tilt title](/media/games/tropical_tilt1.png)
+
+![Tropical Tilt gameplay](/media/games/tropical_tilt2.png)
 
 Implemented with GameMaker Studio.
 
@@ -222,7 +280,7 @@ Implemented with GameMaker Studio.
 
 Implemented with Python and PyGame.
 
-### ThunderCloud (2017)
+### The Trial (ThunderCloud) (2017)
 
 12th grade text-based web adventure. We had a really cool full story... Sadly I
 don't recall what it actually was. ¯\\_(ツ)_/¯
@@ -230,17 +288,27 @@ don't recall what it actually was. ¯\\_(ツ)_/¯
 This was the first completed project where I directly contributed code. In all
 subsequent projects I have been the primary code contributor.
 
+![p1](/media/games/the_trial_1.png)
+
+![pn](/media/games/the_trial_2.png)
+
 Implemented with vanilla JavaScript.
 
 ### Cultivate (2017)
 
-12th farming game.
+12th grade farming game.
 
 Implemented with Python with a Raspberry Pi SenseHat.
 
 ### Ardence (2016)
 
 11th grade arena fighter. The first Massive _Offline_ Battle Arena game.
+
+![ardence title](/media/games/ardence_title.png)
+
+![ardence battle 1](/media/games/ardence_battle1.png)
+
+![ardence battle 2](/media/games/ardence_battle2.png)
 
 Implemented with raw GameMaker Studio.
 
