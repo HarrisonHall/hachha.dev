@@ -23,7 +23,7 @@ I do, I haven't had surprisingly few issues using with Steam on Linux.
 | VCS           | `jj` (`git`)                |
 | Forge         | `radicle`, Github           |
 | Feeds         | `slipstream`, Feeder        |
-| Tasks         | `cfait`                     |
+| Tasks         | A bullet journal            |
 | Comms         | Discord, Signal, ProtonMail |
 | Browser       | Firefox                     |
 | Widgets       | rofi                        |

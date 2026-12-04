@@ -15,4 +15,8 @@ me know!
   - Seed search results for others, seeding required to earn currency used in
     future searches
 - A not-shitty word editor
-  - _Not_ WYSIWYG, though I do like markdown editors
+  - _Not_ WYSIWYG, though I do like Markdown editors
+- A decent TUI spreadsheet editor
+- A digital sticker book
+  - Add stickers, photos, & notes to a 2D collage
+  - Simple directory archival web page generator

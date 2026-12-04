@@ -19,14 +19,14 @@ and Blue Prince. This is still being actively developed and is not yet in a
 "playable" state.
 
 The "simulation" of the game is fully distinct from the Macroquad frontend.
-Should the gameplay actually be fun, I may consider using gdext-rs to create a
+Should the gameplay actually be fun, I may consider using `gdext-rs` to create a
 Godot frontend.
 
-Gitown is [available on this site](https://hachha.dev/gitown/).
+A gitown preview is [available on this site](https://hachha.dev/gitown/).
 
 ![gitown](/media/games/gitown-0.9.0.png)
 
-Implemented with Macroquad.
+Made with Macroquad.
 
 ### Hadll (2026+)
 
@@ -41,7 +41,7 @@ correct and it only counts as a single point!
 
 ![hadll](/media/games/hadll.png)
 
-Implemented with Leptos.
+Made with Leptos.
 
 ### Star Tower Crush (2026+)
 
@@ -51,7 +51,7 @@ continue work.
 
 ![star tower crush](/media/games/star_tower_crush.png)
 
-Implemented with Godot.
+Made with Godot.
 
 ### Star Tower (2026)
 
@@ -60,7 +60,7 @@ but lost motivation.
 
 ![star tower](/media/games/star_tower.png)
 
-Implemented with Macroquad.
+Made with Macroquad.
 
 ### Lifeguard Duty (2026)
 
@@ -76,14 +76,14 @@ Lifeguard Duty is [available on this site](https://hachha.dev/lifeguard-duty/).
 
 ![lifeguard duty](/media/games/lifegaurd-duty.png)
 
-Implemented with Macroquad.
+Made with Macroquad.
 
 ### Scaredy Cats (2025)
 
 An attempt at my own spooky friend-slop. Imagine Lethal Company mixed with
 Luigi's Mansion and platforming mechanics.
 
-Implemented with Godot.
+Made with Godot.
 
 ### Pachisim (2024–2025)
 
@@ -124,9 +124,11 @@ You play a sentient taxi that kills & eats people.
 
 ![killer taxi](/media/games/killer_taxi.png)
 
-![killer taxi city](/media/games/killer_taxi_city.png)
+![killer taxi ortho](/media/games/killer_taxi_ortho.png)
 
-Implemented with Godot.
+![killer taxi night](/media/games/killer_taxi_night.png)
+
+Made with Godot.
 
 ## History
 
@@ -147,7 +149,7 @@ implement.
 
 ![bigsword 2](/media/games/bigsword2.png)
 
-Implemented with Godot.
+Made with Godot.
 
 ### 2Bit Physics (2021)
 
@@ -169,7 +171,7 @@ were inspired by the Atari 2600 _Adventure_ game.
 
 ![2bit phys puzzle 2](/media/games/2bit_phys_p2.png)
 
-Implemented with Godot.
+Made with Godot.
 
 ### Magnus (2021)
 
@@ -177,7 +179,7 @@ A first-person 3D platformer with magnet mechanics.
 
 ![magnus](/media/games/magnus_2021.png)
 
-Implemented with Godot.
+Made with Godot.
 
 ### Crazy Train (2020)
 
@@ -185,7 +187,7 @@ We wanted to work on our own version of Helltaker.
 
 ![crazy train](/media/games/crazy_train.gif)
 
-Implemented with Godot.
+Made with Godot.
 
 ### Gerry's Mod (2020)
 
@@ -199,26 +201,26 @@ fun making this in college.
 
 ![gerry's mod class](/media/games/gerry_class.png)
 
-Implemented with Godot.
+Made with Godot.
 
 ### Thundercloud (again) (2020)
 
 ![thundercloud battle](/media/games/thundercloud_battle.png)
 
-Implemented with Godot.
+Made with Godot.
 
 ### Fruit Cutter (2020)
 
 This was my first project that supported online multiplayer. Each player
 controlled a piece of fruit and had to dodge obstacles while on a cutting board.
 
-Implemented with Godot.
+Made with Godot.
 
 ### CLI RPG (2019)
 
 ![cli rpg](/media/games/cli_rpg.png)
 
-Implemented with Curses (Python).
+Made with Python+Curses.
 
 ### Ballgame (2019)
 
@@ -226,9 +228,9 @@ My first foray into 3D gamedev.
 [Ballgame](https://github.com/trackl-games/ballgame) is a 3D marble platformer.
 
 I was shocked by how useful Calculus 3 was when developing this game. My physics
-background certainly helped, but I believe the way of thinking when taking calc3
-most directly lowered the barrier of difficulty of 3D games in my future
-projects.
+background certainly helped, but I believe the way of thinking developed when
+taking Multivariable Calculus most directly lowered the barrier of difficulty of
+3D games in my future projects.
 
 I worked on this game with a close friend who did most of the art.
 
@@ -238,7 +240,7 @@ I worked on this game with a close friend who did most of the art.
 
 ![ballgame debug](/media/games/ballgame_village.png)
 
-Implemented with Godot.
+Made with Godot.
 
 ### Platty (2019)
 
@@ -251,7 +253,7 @@ playback system for speedrunning the game.
 
 ![platty 3](/media/games/platty3.png)
 
-Implemented with GameMaker Studio.
+Made with GameMaker Studio.
 
 ### TriGame (2019)
 
@@ -262,7 +264,7 @@ interact with the environment in different ways.
 
 ![trigame 1](/media/games/trigame2.png)
 
-Implemented with GameMaker Studio.
+Made with GameMaker Studio.
 
 ### Tropical Tilt (Tilted vapor) (2018)
 
@@ -274,11 +276,17 @@ device gyroscope and color.
 
 ![Tropical Tilt gameplay](/media/games/tropical_tilt2.png)
 
-Implemented with GameMaker Studio.
+Made with GameMaker Studio.
 
 ### Pidergame (2017)
 
-Implemented with Python and PyGame.
+An automata/programming game where you add units to your ship with different
+directives. Each level was a puzzle that could be solved by a selection of the
+correct "piders" with correct instructions.
+
+![pidergame](/media/games/pidergame.png)
+
+Made with Python+PyGame.
 
 ### The Trial (ThunderCloud) (2017)
 
@@ -292,13 +300,13 @@ subsequent projects I have been the primary code contributor.
 
 ![pn](/media/games/the_trial_2.png)
 
-Implemented with vanilla JavaScript.
+Made with vanilla JavaScript.
 
 ### Cultivate (2017)
 
 12th grade farming game.
 
-Implemented with Python with a Raspberry Pi SenseHat.
+Made with Python with a Raspberry Pi SenseHat.
 
 ### Ardence (2016)
 
@@ -310,13 +318,13 @@ Implemented with Python with a Raspberry Pi SenseHat.
 
 ![ardence battle 2](/media/games/ardence_battle2.png)
 
-Implemented with raw GameMaker Studio.
+Made with raw GameMaker Studio.
 
 ### Rage (2015)
 
 10th grade platformer fighter. We were really into Smash Bros.
 
-Implemented with raw GameMaker Studio.
+Made with raw GameMaker Studio.
 
 ### Arrow (2013)
 

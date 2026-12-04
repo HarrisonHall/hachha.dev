@@ -7,3 +7,4 @@ I will immediately commit to any of the following:
 - _Any_ Evangelion event in Japan.
 - Join a beer relay team.
 - Play friendslop (_being drunk is both implied and required_).
+- Start a new game project.

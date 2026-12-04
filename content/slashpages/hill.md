@@ -8,3 +8,4 @@
   aren't it.
 - There is little worse than a Microsoft product
   <i class="ph-fill ph-smiley-melting"></i>
+- Sum types are fantastic
