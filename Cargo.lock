@@ -1319,7 +1319,7 @@ dependencies = [
 
 [[package]]
 name = "hachha-dev"
-version = "0.21.0"
+version = "0.21.1"
 dependencies = [
  "atom_syndication",
  "axum",

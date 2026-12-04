@@ -113,7 +113,11 @@ impl Site {
                 .templater
                 .render_template(page.as_ref(), &render_context)
             {
-                Ok(rendered_page) => rendered_page,
+                Ok(rendered_page) => {
+                    let updated_rendered_page =
+                        rendered_page.replace("<img ", "<img loading=\"lazy\" ");
+                    updated_rendered_page
+                }
                 Err(e) => {
                     tracing::error!("Error rendering page: {e}");
                     pages::error::WORST_CASE_404.to_string()
