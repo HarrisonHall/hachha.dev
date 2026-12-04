@@ -192,7 +192,7 @@ impl SiteConfig {
 
 #[derive(RustEmbed)]
 #[folder = "resources/templates/"]
-#[include = "*.html"]
+#[include = "*.html.hbs"]
 pub struct Templates;
 
 /// Create handlebars templater for the site.

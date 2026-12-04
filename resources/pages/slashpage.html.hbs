@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head>{{> templates/head.html.hbs }} {{> templates/pages/blog/code_style.html.hbs }}</head>
+    <body class="blog-page">
+        {{> templates/navbar.html.hbs }}
+        <main class="blog-article">
+            <div class="blog-markdown slashes">
+                <div class="container grid-md">{{{markdown (lookup this "slashpage-content")}}}</div>
+                {{> templates/pages/slashpages/slashpage.html.hbs }}
+            </div>
+        </main>
+        {{> templates/footer.html.hbs }}
+    </body>
+</html>

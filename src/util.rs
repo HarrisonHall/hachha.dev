@@ -268,6 +268,8 @@ pub fn adjust_content_header(
         "image/gif"
     } else if resource.ends_with(".html") {
         "text/html"
+    } else if resource.ends_with(".hbs") {
+        "text/html"
     } else if resource.ends_with(".ico") {
         "image/vdn.microsoft.icon"
     } else if resource.ends_with(".jpg") || resource.ends_with(".jpeg") {

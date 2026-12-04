@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>{{> templates/head.html.hbs }} {{> templates/pages/blog/code_style.html.hbs }}</head>
+    <body class="blog-page">
+        {{> templates/navbar.html.hbs }}
+        {{> templates/h-card.html.hbs }}
+        <main class="blog-article blog-post h-entry">
+            <div class="padded">
+                <div class="text-left">
+                    <h1 style="margin-bottom: 0.2em; font-size: 1.75rem;" class="p-name">{{name}}</h1>
+                    <h2 style="margin-bottom: 0.1em;
+                               font-size: 1.25rem;
+                               padding-left: 0.25em"
+                        class="p-summary">{{blurb}}</h2>
+                    <div style="margin-bottom: 1em;">{{> templates/generic/date_badge.html.hbs date=date }}</div>
+                    <a class="p-author h-card hidden" href="https://hachha.dev">Harrison Hall</a>
+                    {{#if tags }}
+                        <div class="container tags">
+                            <a href="/blog"
+                               class="icon-link"
+                               style="font-size: 1.15em;
+                                      margin-top: auto;
+                                      margin-bottom: auto;
+                                      margin-left: 0.25em;
+                                      margin-right: 0.5rem;
+                                      color: var(--accent)">
+                                <i class="ph-fill ph-tag"></i>
+                            </a>
+                            {{#each tags }}
+                                <a href="/blog/tag/{{this}}" class="tag p-category">{{this}}</a>
+                            {{/each}}
+                        </div>
+                    {{/if}}
+                </div>
+            </div>
+            <div class="blog-markdown e-content">{{> templates/pages/blog/blog_section.html.hbs }}</div>
+        </main>
+        {{> templates/footer.html.hbs }}
+    </body>
+</html>

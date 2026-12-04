@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>{{> templates/head.html.hbs }}</head>
+    <body class="index-page">
+        {{> templates/navbar.html.hbs }}
+        <main>
+            <div class="">
+                <div class="text-center">
+                    <h1 style="font-size: 4rem">Harrison Hall</h1>
+                    <p>{{{html phrase}}}</p>
+                </div>
+            </div>
+            <div class="section">
+                <img src="/media/profile-b.png"
+                     alt="Profile picture of Harrison."
+                     class="img-circle img-large img-center"></img>
+            </div>
+            {{> templates/h-card.html.hbs }}
+            <!-- -->
+            {{> templates/pages/index/link_tree.html.hbs }}
+            <!-- -->
+            {{> templates/generic/divider_hor.html.hbs }}
+            <!-- -->
+            <div class="links">
+                {{#each links }}
+                    <a href="{{url}}"
+                       {{#if target }}
+                       target="{{target}}"
+                       {{/if}}
+                       class="link">{{name}}</a>
+                {{/each}}
+            </div>
+        </main>
+        <!-- -->
+        {{> templates/footer.html.hbs }}
+    </body>
+</html>

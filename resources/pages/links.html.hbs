@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>{{> templates/head.html.hbs }}</head>
+    <body class="links-page">
+        {{> templates/navbar.html.hbs }}
+        <main>
+            <h1 style="font-size: 3rem;
+                       margin-bottom: 0px;
+                       margin-left: auto;
+                       margin-right: auto"
+                class="text-center">
+                Links
+                <a href="/links.feed"
+                   class="icon-link-inline"
+                   target="_blank"
+                   style="margin-top: auto;
+                          margin-bottom: auto;
+                          margin-left: 0.5rem">
+                    <i class="ph-fill ph-rss-simple" style="font-size: 2.5rem"></i>
+                </a>
+            </h1>
+            <p class="blog-markdown narrow">
+                This <em>link blog</em> is a collection of fun, interesting, or
+                educational links that I think are worth sharing (I probably found them
+                from something in
+                <a href="https://feeds.hachha.dev/" target="_blank">my slipstream</a>).
+                While the links available are mostly agreeable, I may not necessarily
+                agree myself with the content or authors-- but that doesn't mean the
+                ideas aren't worth thinking about.
+                <em>Hope you learn something neat!</em>
+            </p>
+            <div class="section striped-list">
+                {{#each links }}
+                    <div class="click-box"
+                         style="{{#if darken }}background-color: var(--card);
+                                {{/if}}">
+                        <a href="{{url}}" target="_blank" class="subtle">
+                            <div class="flex-row narrow">
+                                <div class="flex-auto padded-md">
+                                    <h5 class="tile-title" style="font-size: 1rem; margin-bottom: 0px">{{title}}</h5>
+                                    <p class="tile-subtitle" style="margin-bottom: 0px">{{description}}</p>
+                                </div>
+                                <div class="flex-initial padded-md">
+                                    {{> templates/generic/date_badge.html.hbs date=date }}
+                                    {{#if tags }}
+                                        <div class="padded-sm text-center">
+                                            {{#each tags }}
+                                                {{#if (matches this "star") }}
+                                                    <i class="ph-fill ph-star" style="font-size: 1rem"></i>
+                                                {{/if}}
+                                                {{#if (matches this "like") }}
+                                                    <i class="ph-fill ph-thumbs-up" style="font-size: 1rem"></i>
+                                                {{/if}}
+                                                {{#if (matches this "funny") }}
+                                                    <i class="ph-fill ph-mask-happy" style="font-size: 1rem"></i>
+                                                {{/if}}
+                                            {{/each}}
+                                        </div>
+                                    {{/if}}
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                {{/each}}
+            </div>
+        </main>
+        {{> templates/footer.html.hbs }}
+    </body>
+</html>

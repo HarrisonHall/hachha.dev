@@ -126,7 +126,7 @@ impl Pages {
 /// Embedded page templates.
 #[derive(RustEmbed)]
 #[folder = "resources/pages"]
-#[include = "*.html"]
+#[include = "*.html.hbs"]
 struct EmbeddedPages;
 
 struct SiteMapBuilder {

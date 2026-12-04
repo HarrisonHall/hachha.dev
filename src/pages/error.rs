@@ -16,7 +16,7 @@ impl ErrorPage {
     /// Generate new error page.
     pub fn new(_packed_data: Arc<PackedData>) -> Result<Self> {
         Ok(ErrorPage {
-            raw_page: util::read_embedded_text::<EmbeddedPages>("404.html")?,
+            raw_page: util::read_embedded_text::<EmbeddedPages>("404.html.hbs")?,
             context: json!({}),
         })
     }

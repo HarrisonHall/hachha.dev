@@ -14,7 +14,7 @@ impl IndexPage {
     /// Generate new index page.
     pub fn new(packed_data: Arc<PackedData>) -> Result<Self> {
         Ok(IndexPage {
-            raw_page: read_embedded_text::<EmbeddedPages>("index.html")?,
+            raw_page: read_embedded_text::<EmbeddedPages>("index.html.hbs")?,
             config: packed_data.read_toml::<Config>("content/index_phrases.toml")?,
         })
     }

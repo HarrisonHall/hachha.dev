@@ -17,8 +17,8 @@ impl BlogpostPages {
     /// Generate new blogs pages.
     pub fn new(packed_data: Arc<PackedData>) -> Result<Self> {
         // Parse pages.
-        let blogs_template = util::read_embedded_text::<EmbeddedPages>("blogs.html")?;
-        let post_template = util::read_embedded_text::<EmbeddedPages>("post.html")?;
+        let blogs_template = util::read_embedded_text::<EmbeddedPages>("blogs.html.hbs")?;
+        let post_template = util::read_embedded_text::<EmbeddedPages>("post.html.hbs")?;
         let mut posts = Vec::<Post>::new();
         for (path, _data) in packed_data.iter() {
             if !(path.starts_with("content/posts") && path.ends_with(".md")) {

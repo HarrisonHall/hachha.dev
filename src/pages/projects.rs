@@ -20,7 +20,7 @@ impl ProjectsPage {
     /// Generate new projects page.
     pub fn new(packed_data: Arc<PackedData>) -> Result<Self> {
         // Parse index file.
-        let raw_index = util::read_embedded_text::<EmbeddedPages>("projects.html")?;
+        let raw_index = util::read_embedded_text::<EmbeddedPages>("projects.html.hbs")?;
 
         // Parse projects.
         let mut projects = packed_data.read_toml::<Projects>("content/projects.toml")?;
